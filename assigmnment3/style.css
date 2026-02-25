@@ -1,0 +1,67 @@
+body{
+background-color: aliceblue;
+ background-repeat:inherit;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+margin: 0;
+box-shadow: inset;
+}
+.div1{
+    background-color:aliceblue;
+    width: 500px;
+    padding: 40px 100px;
+    border-radius: 12px;
+}
+.div2{
+    background-color: white;
+    width: 500px;
+    padding: 40px 100px;
+    border-radius: 12px;
+     box-shadow: inset;
+     margin-bottom: 20px;
+}
+.div3{
+    background-color: white;
+    width: 500px;
+    padding: 40px 100px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.div4{
+    background-color: white;
+    width: 500px;
+    padding: 40px 100px;
+    border-radius: 12px;
+}
+button{
+    background-color: rgb(34, 168, 246);
+    color: azure;
+     border: none;
+    border: 2px solid #ddd;
+    box-shadow: inset;
+     border-radius: 15px;
+    padding: 5px 15px;
+}
+#name{
+    padding: 5px 15px;
+    margin-bottom: 5px;
+}
+   #name:hover{
+    border-color: #9333EA;
+}
+.button-row {
+    display: flex;
+    gap: 10px;  /* Creates space between buttons */
+}
+#btn3{
+    margin-left: 50px;
+}
+.div1 h2,
+.div2 h4,
+.div3 h4,
+.div4 h4 {
+    text-align: center;
+}
